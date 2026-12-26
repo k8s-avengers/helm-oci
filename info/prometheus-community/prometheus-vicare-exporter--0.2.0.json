@@ -1,0 +1,9 @@
+{
+  "chart.name_target": "prometheus-community/prometheus-vicare-exporter",
+  "chat.repo.source": "https://prometheus-community.github.io/helm-charts",
+  "version": "0.2.0",
+  "app_version": "v0.8.0",
+  "description": "Prometheus exporter for Viessmann heating systems via the ViCare API",
+  "oci_target": "ghcr.io/k8s-avengers/helm-oci/prometheus-community",
+  "oci_target_version": "ghcr.io/k8s-avengers/helm-oci/prometheus-community/prometheus-vicare-exporter:0.2.0"
+}
